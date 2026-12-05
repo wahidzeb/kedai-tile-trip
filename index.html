@@ -206,6 +206,8 @@ html,body{background:#ffe9c8}
 /* short landscape result card: More games + Share pills stack top-left, card sits to their right (never under them) */
 @media (orientation:landscape) and (max-height:500px){#scrWin{padding-left:calc(env(safe-area-inset-left,0px) + 174px);padding-right:calc(env(safe-area-inset-right,0px) + 12px)}}
 
+/* 1205 QA polish 2: Share stays off during play and on the tip card (shown on title, levels, collection, pause and level complete) */
+body:has(#hud:not(.hidden)):not(:has(#scrPause:not(.hidden))):not(:has(#scrWin:not(.hidden))):not(:has(#scrLose:not(.hidden))) #zgShare,body:has(#scrIntro:not(.hidden)) #zgShare{display:none!important}
 </style>
 <!--zg-ld--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Kedai Tile Trip", "url": "https://zaibgames.com/kedai-tile-trip/", "description": "Kedai Tile Trip by Zaib: a free triple tile match puzzle. Tap clay tiles of kuih, wau kites, batik and ketupat into your tray, match three to clear them and fill your Kedai Collection. 36 levels, free Undo, Shuffle and Send back.", "genre": "Puzzle", "applicationCategory": "Game", "operatingSystem": "Any", "gamePlatform": ["Web browser", "Mobile web browser"], "playMode": "SinglePlayer", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Zaib"}, "publisher": {"@type": "Organization", "name": "Games by Zaib", "url": "https://zaibgames.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "image": "https://zaibgames.com/kedai-tile-trip/og.jpg"}</script><!--/zg-ld-->
 </head>
